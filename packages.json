@@ -1,12 +1,12 @@
 [
   {
     "package": "gfplot",
-    "url": "https://github.com/gflab/gfplot",
+    "url": "https://github.com/fenggaolab/gfplot",
     "branch": "master"
   },
   {
     "package": "clinstats",
-    "url": "https://github.com/gflab/clinstats",
+    "url": "https://github.com/fenggaolab/clinstats",
     "branch": "main"
   }
 ]

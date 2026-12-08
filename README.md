@@ -11,8 +11,8 @@ Built packages are online at **<https://gflab.r-universe.dev>**.
 
 | Package | Source | Universe page | Status |
 | --- | --- | --- | --- |
-| `gfplot` | [gflab/gfplot](https://github.com/gflab/gfplot) | <https://gflab.r-universe.dev/gfplot> | [![checks](https://gflab.r-universe.dev/gfplot/badges/checks)](https://gflab.r-universe.dev/gfplot) |
-| `clinstats` | [gflab/clinstats](https://github.com/gflab/clinstats) | <https://gflab.r-universe.dev/clinstats> | [![checks](https://gflab.r-universe.dev/clinstats/badges/checks)](https://gflab.r-universe.dev/clinstats) |
+| `gfplot` | [fenggaolab/gfplot](https://github.com/fenggaolab/gfplot) | <https://gflab.r-universe.dev/gfplot> | [![checks](https://gflab.r-universe.dev/gfplot/badges/checks)](https://gflab.r-universe.dev/gfplot) |
+| `clinstats` | [fenggaolab/clinstats](https://github.com/fenggaolab/clinstats) | <https://gflab.r-universe.dev/clinstats> | [![checks](https://gflab.r-universe.dev/clinstats/badges/checks)](https://gflab.r-universe.dev/clinstats) |
 
 ## Installing
 
@@ -28,8 +28,8 @@ This downloads a prebuilt binary, so no compiler is needed.
 The GitHub route keeps working and is unchanged:
 
 ```r
-remotes::install_github("gflab/gfplot")
-remotes::install_github("gflab/clinstats")
+remotes::install_github("fenggaolab/gfplot")
+remotes::install_github("fenggaolab/clinstats")
 ```
 
 ## Editing
